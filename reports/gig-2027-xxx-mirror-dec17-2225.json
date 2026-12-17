@@ -1,0 +1,22 @@
+{
+  "volume": "1989–1992 · XXX — Foreign Economic Policy",
+  "unchanged_public_urls": true,
+  "new_candidate_in_volume_mirror_only": {
+    "id": "xxx-bush-kaifu-china-yen-loan-multilateral-lending-jul7-1990",
+    "pdf": "documents/xxx-bush-kaifu-china-yen-loan-multilateral-lending-jul7-1990.pdf",
+    "sha256": "5b618b3f94e3c2b89a8a1ad1f5294bd41b445fecd181b1334c4618bdf80bf4cd",
+    "bytes": 86919,
+    "source_note": "reports/xxx-bush-kaifu-china-yen-loan-multilateral-lending-jul7-1990-source-note.md",
+    "scope": "Economic excerpt, archival scan 4, provenance on packet page 2."
+  },
+  "existing_packet_backups": [
+    {
+      "id": "xxx-us-poland-relations-declaration-mar20-1991",
+      "pdf": "documents/xxx-us-poland-relations-declaration-mar20-1991.pdf",
+      "bytes": 91151,
+      "sha256": "62237ea834e45532b457b72e50a4d0d9b84942c1a999197c5b6de85e46dd16b8",
+      "source": "https://www.govinfo.gov/content/pkg/PPP-1991-book1/pdf/PPP-1991-book1.pdf#page=305",
+      "scope": "Both retained pages checked against the cited GovInfo full book, scans 305–306. Subsequent records securely omitted and original provenance retained on packet page 3."
+    }
+  ]
+}
