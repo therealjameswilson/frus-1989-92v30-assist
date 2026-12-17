@@ -1,0 +1,50 @@
+{
+  "format": "gig-2027-packet-backup/v1",
+  "volume": "XXX — Foreign Economic Policy",
+  "batch": 1,
+  "register_version": 509,
+  "original_register": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/register.json",
+  "note": "Exact copies of previously published primary-source print packets. Original site links remain unchanged. Working citations and recorded boundaries are reproduced from the register.",
+  "entries": [
+    {
+      "vol": "1989–1992 · XXX — Foreign Economic Policy",
+      "kind": "Declassified archival record",
+      "id": "xxx-bush-collor-enterprise-americas-jun28-1990",
+      "title": "Bush–Collor telephone conversation on the Enterprise for the Americas Initiative, June 28, 1990",
+      "file": "collor.pdf",
+      "pages": [
+        1,
+        2
+      ],
+      "source": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-nsc/321498139/1990-06-28--Collor-de-Mello.pdf#page=1",
+      "citation": "Source: Bush Library, George H.W. Bush Presidential Records, National Security Council, Presidential Telcon Files, OA/ID CF01731, folder CF01731-018, “[Memorandum of Telephone Conversations (Telcons) - January 1990-July 1990]: June 1990,” “Telephone Conversation with President Fernando Collor de Mello of Brazil,” June 28, 1990, document 5190, marked “Add On” (NAID 428080813). Confidential; declassified. PDF scans 1–2.",
+      "scope": "Complete two-page telcon, including the end-of-conversation line. The NARA citation marker at scan 3 is excluded. Released under FOIA 2000-0429-F; first page bears a declassification stamp under Executive Order 12958, as amended. Donald C. Johnson is identified as notetaker.",
+      "reason": "Collor links the June 27 initiative to Brazil’s market reforms and contrasts it with the Brady Plan. Bush offers to send details through the ambassador. The call does not record a negotiated commitment.",
+      "packet_url": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/xxx-bush-collor-enterprise-americas-jun28-1990.pdf",
+      "backup_path": "documents/xxx-bush-collor-enterprise-americas-jun28-1990.pdf",
+      "sha256": "fc13f61b27a995633d5ef7cc9153d14aaf54681eb291646f20571b6e5c3e497e",
+      "bytes": 81668,
+      "provenance_page": 3
+    },
+    {
+      "vol": "1989–1992 · XXX — Foreign Economic Policy",
+      "kind": "Declassified archival record",
+      "id": "xxx-bush-menem-enterprise-americas-jun28-1990",
+      "title": "Bush–Menem telephone conversation on hemispheric free trade, June 28, 1990",
+      "file": "menem.pdf",
+      "pages": [
+        1,
+        2
+      ],
+      "source": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-nsc/321498139/1990-06-28--Menem.pdf#page=1",
+      "citation": "Source: Bush Library, George H.W. Bush Presidential Records, National Security Council, Presidential Telcon Files, OA/ID CF01731, folder CF01731-018, “[Memorandum of Telephone Conversations (Telcons) - January 1990-July 1990]: June 1990,” “Telephone Conversation with President Carlos Saul Menem of Argentina,” June 28, 1990, document 5226 (NAID 428080817). Confidential; declassified. PDF scans 1–2.",
+      "scope": "Complete two-page telcon, including the end-of-conversation line. The NARA citation marker at scan 3 is excluded. Released under FOIA 2000-0429-F; first page bears a declassification stamp under Executive Order 12958, as amended. Donald C. Johnson is identified as notetaker.",
+      "reason": "Menem welcomes the June 27 proposal for hemispheric free trade, links it to Argentina’s integration efforts, and proposes discussing it further when Bush visits. The call records early reception, not an agreement.",
+      "packet_url": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/xxx-bush-menem-enterprise-americas-jun28-1990.pdf",
+      "backup_path": "documents/xxx-bush-menem-enterprise-americas-jun28-1990.pdf",
+      "sha256": "aac27a68b8c152bf94a4b8c55ea3181f9356e127d2fcf9204e94912a90d6634a",
+      "bytes": 78702,
+      "provenance_page": 3
+    }
+  ]
+}
