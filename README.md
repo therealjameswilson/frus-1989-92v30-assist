@@ -21,3 +21,7 @@ Official volume page:
 - Source starter report in `reports/source-starter.md`.
 
 Generated from the history.state.gov Status of the Series snapshot checked on May 29, 2026.
+
+## Public document packets
+
+- [Signed June 27, 1991 U.S.–Chile debt reduction agreement](https://therealjameswilson.github.io/frus-1989-92v30-assist/#packet-xxx-us-chile-debt-reduction-jun27-1991): signed facsimile, both appendices, provenance sheet, and copyable Source Note.
