@@ -25,3 +25,4 @@ Generated from the history.state.gov Status of the Series snapshot checked on Ma
 ## Public document packets
 
 - [Signed June 27, 1991 U.S.–Chile debt reduction agreement](https://therealjameswilson.github.io/frus-1989-92v30-assist/#packet-xxx-us-chile-debt-reduction-jun27-1991): signed facsimile, both appendices, provenance sheet, and copyable Source Note.
+- [Signed December 11 and 15, 1992 U.S.–Chile foreign-assistance debt agreement](https://therealjameswilson.github.io/frus-1989-92v30-assist/#packet-xxx-us-chile-foreign-assistance-debt-dec1992): Treasury facsimile, appendices, provenance sheet, and Source Note. Distinct from the 1991 agricultural debt agreement.
